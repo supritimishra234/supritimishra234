@@ -1,6 +1,4 @@
 <div align="center">
-
-<!-- Animated Typing Header with Google Font (JetBrains Mono) -->
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=1100&color=22C55E&background=0D111700&center=true&vCenter=true&width=760&lines=Hi+there%2C+I%27m+Supriti+%F0%9F%91%8B;Cybersecurity+%26+Web+Dev+Collaborator;Ethical+Hacking+%7C+Network+Security+%7C+Systems" alt="Typing SVG" />
 </a>
